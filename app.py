@@ -207,7 +207,7 @@ with tab_forecast:
                 date_side, hour_side = st.columns(2)
                 day = date_side.date_input("Date", key="day", min_value=first.date(), max_value=last.date())
                 hour = hour_side.selectbox("Hour", range(24), key="hour", format_func=lambda h: f"{h:02d}:00")
-                st.caption("The first hour to forecast. The model reads the 24 hours before it.")
+                st.caption(f"Choose from {first:%d %b %Y} to {last:%d %b %Y}. The model reads the 24 hours before this time.")
 
                 start = pd.Timestamp(day) + pd.Timedelta(hours=hour)
                 if start < first or start > last:
