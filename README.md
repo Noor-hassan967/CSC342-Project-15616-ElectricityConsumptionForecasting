@@ -2,7 +2,7 @@
 
 Forecasts hourly electricity use for the next 1 to 12 hours from the last 24 hours.
 
-**Live app:** LIVE_LINK_HERE
+**Live app:** [electricity-forecast-15616.streamlit.app](https://electricity-forecast-15616.streamlit.app)
 
 | | |
 |---|---|
@@ -63,6 +63,8 @@ The model with the lowest validation RMSE was chosen. All four were trained for 
 
 ![Actual and predicted use](results/fig9_actual_vs_predicted.png)
 
+![Accuracy page of the app](screenshots/accuracy.png)
+
 ## Limitations
 - The model does not know the weather or public holidays, so special days have bigger errors.
 - After about 14 hours a simple guess is better, so the app stops at 12 hours.
@@ -92,3 +94,7 @@ dataset/                        Data and dataset information
 results/                        Graphs and score tables
 screenshots/                    Pictures of the app
 ```
+
+## Acknowledgements
+- Dataset: Hourly Energy Consumption by Rob Mulla (robikscube) on Kaggle, with data from PJM Interconnection
+- Libraries: TensorFlow / Keras, pandas, NumPy, scikit-learn, Matplotlib, Altair and Streamlit
