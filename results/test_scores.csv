@@ -1,0 +1,5 @@
+,MAE,MSE,RMSE,MAPE %
+Guess: same as last hour,1054.25,1.833436e+06,1354.04,3.43
+Guess: same hour yesterday,2206.08,9.160308e+06,3026.6,7.01
+Exp 1: first LSTM,508.44,453981.53,673.78,1.64
+Final model,221.5,96758.3,311.06,0.71

@@ -1,0 +1,20 @@
+DATASET INFORMATION
+
+Name:     Hourly Energy Consumption
+Source:   https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption
+File:     PJME_hourly.csv (PJM East region, USA)
+Rows:     145,366 (one row for each hour)
+Period:   2002-01-01 to 2018-08-03
+
+COLUMNS
+Datetime  Date and hour
+PJME_MW   Electricity use in megawatts (MW). This is the input (past hours)
+          and the target (next hour).
+
+HOW TO DOWNLOAD
+1. Open the source link and sign in to Kaggle.
+2. Click Download and unzip the file.
+3. Copy PJME_hourly.csv into this "dataset" folder.
+
+OTHER FILE
+app_history.csv  Cleaned test period (2016 to 2018), made by the notebook for the app.

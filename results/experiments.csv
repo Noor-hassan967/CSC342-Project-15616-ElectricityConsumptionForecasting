@@ -1,0 +1,8 @@
+,MAE,MSE,RMSE,MAPE %,Weights,Minutes
+Guess: same as last hour,1065.27,1905537.75,1380.41,3.44,,
+Guess: same hour yesterday,2246.35,9423917.0,3069.84,7.02,,
+Exp 1: LSTM 32,534.5,520436.72,721.41,1.7,4385.0,0.86
+Exp 2: LSTM 32 + calendar,539.29,481636.28,694.0,1.71,5153.0,0.93
+Exp 3: LSTM 64 + calendar,513.09,436858.19,660.95,1.62,18497.0,1.85
+Exp 4: LSTM 64+32 + dropout,557.82,535280.75,731.63,1.77,30881.0,3.18
+Final: Exp 3 trained longer,208.19,83160.73,288.38,0.66,18497.0,8.82
